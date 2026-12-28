@@ -62,3 +62,54 @@ Olá! Sou a Suellen, estudante de Gestão da Tecnologia da Informação.
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=susilveira&layout=compact&hide_border=true&bg_color=F8F5FF&title_color=9277C5&text_color=77718A" />
 
 </div>
+<hr>
+
+<h2 align="center">🌷 Meus projetos</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 💜 Portal de Férias
+
+Solução para gerenciamento de solicitações de férias, aprovações e controle de períodos.
+
+**Tecnologias:** Power Apps, Power Automate e SharePoint.
+
+</td>
+<td width="50%" align="center">
+
+### 🐍 Projetos em Python
+
+Projetos desenvolvidos durante meus estudos de programação e lógica.
+
+**Tecnologias:** Python e VS Code.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 🎨 UI/UX Design
+
+Exploração de interfaces, protótipos e experiências digitais.
+
+**Ferramentas:** Figma.
+
+</td>
+<td width="50%" align="center">
+
+### 💻 Desenvolvimento Web
+
+Experimentos e projetos de desenvolvimento Front-end.
+
+**Tecnologias:** HTML, CSS e JavaScript.
+
+</td>
+</tr>
+</table>
+
+</div>
