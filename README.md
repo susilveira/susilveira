@@ -84,4 +84,3 @@ Atualmente, estou direcionando meus estudos para desenvolvimento de software, UI
 **"Learning today, creating tomorrow."**
 
 \</div>
-
