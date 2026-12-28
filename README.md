@@ -31,3 +31,24 @@ Olá! Sou a Suellen, estudante de Gestão da Tecnologia da Informação.
 </p>
 
 </div>
+<hr>
+
+<h2 align="center">💜 Tecnologias & Ferramentas</h2>
+
+<div align="center">
+
+### 💻 Desenvolvimento
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=light" />
+
+### 🛠️ Ferramentas
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" />
+
+### 🌱 Atualmente aprendendo
+
+<img src="https://img.shields.io/badge/JavaScript-E6DDF7?style=for-the-badge&logo=javascript&logoColor=7659A6" />
+<img src="https://img.shields.io/badge/Python-DCE9FA?style=for-the-badge&logo=python&logoColor=5579A5" />
+<img src="https://img.shields.io/badge/UI%2FUX-DCCCF5?style=for-the-badge&logo=figma&logoColor=7659A6" />
+
+</div>
