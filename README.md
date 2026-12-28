@@ -113,3 +113,24 @@ Experimentos e projetos de desenvolvimento Front-end.
 </table>
 
 </div>
+<hr>
+
+<h2 align="center">💌 Vamos nos conectar?</h2>
+
+<div align="center">
+
+<a href="https://github.com/susilveira">
+<img src="https://img.shields.io/badge/GitHub-B8A7E8?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<a href="COLOQUE_SEU_LINK_DO_LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-C5D9F5?style=for-the-badge&logo=linkedin&logoColor=365B88">
+</a>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B8A7E8,50:C5D9F5,100:DCCCF5&height=120&section=footer" width="100%">
+
+### 💜 Learning today, creating tomorrow.
+
+</div>
