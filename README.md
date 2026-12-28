@@ -51,3 +51,14 @@ Olá! Sou a Suellen, estudante de Gestão da Tecnologia da Informação.
 <img src="https://img.shields.io/badge/UI%2FUX-DCCCF5?style=for-the-badge&logo=figma&logoColor=7659A6" />
 
 </div>
+<hr>
+
+<h2 align="center">📊 Minhas estatísticas</h2>
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=susilveira&show_icons=true&hide_border=true&bg_color=F8F5FF&title_color=9277C5&icon_color=8BAFD9&text_color=77718A&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=susilveira&layout=compact&hide_border=true&bg_color=F8F5FF&title_color=9277C5&text_color=77718A" />
+
+</div>
