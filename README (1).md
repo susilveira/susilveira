@@ -10,8 +10,6 @@
 <img src="./notebook-animado.svg" width="100%" alt="Notebook digitando código, com corações e brilhos" />
 </div>
 
-<div align="center"><img src="./divisor-uxui.svg" width="100%" alt="Elementos de UX/UI animados" /></div>
-
 ## 🌸 Sobre mim
 
 Sou profissional de **Tecnologia da Informação** e gosto de unir conhecimento técnico, criatividade e inovação para criar soluções digitais.
@@ -22,7 +20,6 @@ Sou profissional de **Tecnologia da Informação** e gosto de unir conhecimento 
 - 🤝 Também treino novos colaboradores de suporte técnico
 - 📍 Uberlândia, MG, Brasil
 
-<div align="center"><img src="./divisor-uxui.svg" width="100%" alt="Elementos de UX/UI animados" /></div>
 
 ## 🛠️ Ferramentas
 
@@ -52,7 +49,7 @@ Sou profissional de **Tecnologia da Informação** e gosto de unir conhecimento 
 | 🛠️ **Suporte técnico** | Incidentes, redes e chamados em plataformas de Field Service |
 | 📊 **Organização** | Dados, acessos a sistemas e controle de férias |
 
-<div align="center"><img src="./divisor-uxui.svg" width="100%" alt="Elementos de UX/UI animados" /></div>
+<div align="center"><img src="./o-que-faco.svg" width="100%" alt="Automação, design, suporte técnico e organização" /></div>
 
 ## 🚀 Projetos em destaque
 
@@ -60,8 +57,6 @@ Sou profissional de **Tecnologia da Informação** e gosto de unir conhecimento 
 |---|---|---|
 | 🏖️ **Planejador de Férias** | Ajuda a organizar as férias da equipe | Power Apps, Power Automate, SharePoint |
 | 🎀 **Portfólio de Design** | Meus estudos e criações visuais | Figma |
-
-<div align="center"><img src="./divisor-uxui.svg" width="100%" alt="Elementos de UX/UI animados" /></div>
 
 ## 🏅 Certificações
 
@@ -82,8 +77,6 @@ Sou profissional de **Tecnologia da Informação** e gosto de unir conhecimento 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=susilveira&theme=default" alt="Linguagens nos repositórios" />
 
 </div>
-
-<div align="center"><img src="./divisor-uxui.svg" width="100%" alt="Elementos de UX/UI animados" /></div>
 
 ## 💌 Vamos conversar?
 
