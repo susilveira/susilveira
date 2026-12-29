@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 60" width="800" height="60">
+  <defs>
+    <g id="f">
+      <g fill="#FF9ECD"><circle cy="-11" r="9"/><circle cx="10.5" cy="-3.4" r="9"/><circle cx="6.5" cy="9" r="9"/><circle cx="-6.5" cy="9" r="9"/><circle cx="-10.5" cy="-3.4" r="9"/></g>
+      <circle r="6" fill="#FFD66B"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+    </g>
+  </defs>
+  <g transform="translate(80 30)"><use href="#f"/></g>
+  <g transform="translate(240 30)"><use href="#f"/></g>
+  <g transform="translate(400 30)"><use href="#f"/></g>
+  <g transform="translate(560 30)"><use href="#f"/></g>
+  <g transform="translate(720 30)"><use href="#f"/></g>
+</svg>
