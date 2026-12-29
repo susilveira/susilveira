@@ -49,7 +49,6 @@ Sou profissional de **Tecnologia da Informação** e gosto de unir conhecimento 
 | 🛠️ **Suporte técnico** | Incidentes, redes e chamados em plataformas de Field Service |
 | 📊 **Organização** | Dados, acessos a sistemas e controle de férias |
 
-<div align="center"><img src="./o-que-faco.svg" width="100%" alt="Automação, design, suporte técnico e organização" /></div>
 
 ## 🚀 Projetos em destaque
 
@@ -64,7 +63,6 @@ Sou profissional de **Tecnologia da Informação** e gosto de unir conhecimento 
 - 💻 Educathon: Cidadão Digital
 - 🎨 Introdução ao Design de Interação (UX/UI)
 
-<div align="center"><img src="./divisor-uxui.svg" width="100%" alt="Elementos de UX/UI animados" /></div>
 
 ## 📊 Meu GitHub
 
