@@ -51,7 +51,6 @@ Sou profissional de **Tecnologia da Informação** e gosto de unir conhecimento 
 
 <div align="center"><img src="./o-que-faco.svg" width="100%" alt="Automação, design, suporte técnico e organização" /></div>
 
-
 ## 🚀 Projetos em destaque
 
 | Projeto | O que faz | Ferramentas |
